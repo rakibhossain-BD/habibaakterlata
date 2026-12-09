@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Habiba Akter Lata - Registered Nurse & Midwife (BNMC Reg. 108244), Jashore, Bangladesh.">
+<title>Habiba Akter Lata | Registered Nurse &amp; Midwife</title>
+<style>
+  :root{
+    --bg:#f4f6f5; --card:#ffffff; --ink:#1b2b24; --muted:#5f6f68; --line:#e1e7e4;
+    --accent:#1d3d30; --accent-2:#d4a24c; --soft:#e6eee9; --gold:#d4a24c; --green:#3d7a58;
+    --shadow:0 6px 22px rgba(20,50,38,.09);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+  a{color:inherit;text-decoration:none}
+  ul{margin:0;padding:0}
+  .wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+
+  /* ---------- Nav ---------- */
+  .nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+  .brand{font-weight:800;font-size:1.1rem;color:var(--accent);white-space:nowrap}
+  .brand span{color:var(--ink)}
+  .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  .links::-webkit-scrollbar{display:none}
+  .links a{padding:7px 13px;border-radius:999px;font-size:.92rem;font-weight:600;color:var(--muted);white-space:nowrap}
+  .links a:hover{background:var(--soft);color:var(--accent)}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:56px 0 40px;background:radial-gradient(900px 400px at 85% -10%,#c9efe9 0,transparent 60%),radial-gradient(600px 300px at -10% 20%,#e0f3ef 0,transparent 60%)}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;color:var(--accent);box-shadow:var(--shadow)}
+  .badge i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+  h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;margin:16px 0 8px;letter-spacing:-.5px}
+  .role{font-size:1.2rem;font-weight:600;color:var(--accent);margin:0 0 14px}
+  .lead{color:var(--muted);max-width:56ch;margin:0 0 24px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:700;font-size:.95rem;border:2px solid var(--accent);cursor:pointer;font-family:inherit}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.primary:hover{background:#0b5f58}
+  .btn.ghost{background:transparent;color:var(--accent)}
+  .btn.ghost:hover{background:var(--soft)}
+
+  .hero-media{position:relative;display:grid;place-items:center;padding:20px}
+  .photo{width:min(300px,70vw);aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 20px 40px rgba(15,118,110,.28);display:grid;place-items:center;color:#fff;font-size:4rem;font-weight:800;position:relative}
+  .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .float{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 14px;box-shadow:var(--shadow);font-size:.8rem;line-height:1.35;max-width:190px}
+  .float b{display:block;color:var(--accent);font-size:.88rem}
+  .f1{top:2px;left:-6px}.f2{top:42%;right:-14px}.f3{bottom:6px;left:-2px}
+
+  /* ---------- Sections ---------- */
+  section{padding:56px 0}
+  .head{margin-bottom:28px}
+  .head h2{font-size:1.9rem;margin:0 0 4px;letter-spacing:-.3px}
+  .head h2::after{content:"";display:block;width:54px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--accent),var(--accent-2));margin-top:8px}
+  .head p{margin:6px 0 0;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+
+  /* About */
+  .about{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+  .about p{margin:0 0 12px;color:#2c4540}
+  .facts{list-style:none;display:grid;gap:12px}
+  .facts li{display:flex;flex-direction:column;border-bottom:1px dashed var(--line);padding-bottom:10px}
+  .facts li:last-child{border:0;padding:0}
+  .facts small{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.6px;font-size:.72rem}
+  .facts span{font-weight:600}
+
+  /* Timeline */
+  .timeline{position:relative;display:grid;gap:20px;padding-left:28px}
+  .timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;border-radius:3px;background:linear-gradient(var(--accent),var(--accent-2))}
+  .tl{position:relative}
+  .tl::before{content:"";position:absolute;left:-27px;top:26px;width:15px;height:15px;border-radius:50%;background:#fff;border:4px solid var(--accent)}
+  .tl h3{margin:0;font-size:1.15rem}
+  .tl .org{color:var(--accent);font-weight:600;margin:2px 0 4px}
+  .tl .date{display:inline-block;background:var(--soft);color:var(--accent);font-weight:700;font-size:.8rem;padding:3px 12px;border-radius:999px;margin-bottom:8px}
+  .tl ul{padding-left:20px}
+  .tl li{margin-bottom:4px;color:#2c4540}
+
+  /* Skills */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card h3{margin:0 0 12px;font-size:1.05rem;color:var(--accent)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--soft);color:#0b5f58;font-weight:600;font-size:.86rem;padding:6px 13px;border-radius:999px}
+
+  /* Education */
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .edu h3{margin:0;font-size:1.1rem}
+  .edu .inst{color:var(--accent);font-weight:600;margin:2px 0 8px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:.9rem}
+  .meta b{color:var(--ink)}
+  .reg{background:linear-gradient(135deg,var(--accent),#0b5f58);color:#fff;border:0}
+  .reg h3{color:#fff}
+  .reg .meta{color:#d3f3ee}.reg .meta b{color:#fff}
+  .lang{display:grid;gap:10px}
+  .lang div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding-bottom:8px}
+  .lang div:last-child{border:0}
+
+  /* Contact */
+  .contact{background:linear-gradient(135deg,var(--accent),#0b5f58);color:#fff;border-radius:24px;padding:44px 28px;text-align:center}
+  .contact h2{margin:0 0 6px;font-size:1.9rem}
+  .contact p{margin:0 0 22px;color:#d3f3ee}
+  .contact .btn{background:#fff;color:var(--accent);border-color:#fff}
+  .contact .btn:hover{background:var(--soft)}
+  .decl{margin-top:20px;color:var(--muted);font-size:.9rem;text-align:center}
+  footer{padding:24px 0 80px;text-align:center;color:var(--muted);font-size:.88rem}
+
+  .print-fab{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:12px 20px;font:700 .92rem inherit;font-family:inherit;box-shadow:0 6px 18px rgba(0,0,0,.28);cursor:pointer}
+
+  .print-only{display:none}
+
+  /* ---------- Theme: dark forest green + gold ---------- */
+  .nav{background:#21392e;border-bottom:0}
+  .brand,.brand span{color:#fff}
+  .links a{color:#e3ede7}
+  .links a:hover{background:rgba(255,255,255,.12);color:#fff}
+  .hero{background:linear-gradient(180deg,#1c4332 0,#173a2b 100%);color:#fff;padding:56px 0 0}
+  h1{color:#fff}
+  .role{color:var(--gold)}
+  .lead{color:#dbe8e1}
+  .badge{background:rgba(255,255,255,.13);color:#fff;border:0;box-shadow:none}
+  .btn{border-color:rgba(255,255,255,.45);color:#fff}
+  .btn.primary{background:var(--gold);border-color:var(--gold);color:#1b2b24}
+  .btn.primary:hover{background:#e0b25f}
+  .btn.ghost{background:transparent;color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.12)}
+  .photo{border-radius:20px;aspect-ratio:2/3;width:min(250px,70vw);border:5px solid #4d7a69;background:#2f5a49;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+  .stats{width:min(1080px,100% - 32px);margin:38px auto -52px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative;z-index:2}
+  .stat{background:#fff;border-radius:16px;padding:18px 14px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.16)}
+  .stat b{display:block;color:var(--accent);font-size:1.05rem;line-height:1.3}
+  .stat span{display:block;color:var(--muted);font-size:.78rem;margin-top:6px}
+  #about{padding-top:110px}
+  .head h2{color:var(--accent)}
+  .head h2::after{background:var(--gold)}
+  .card h3{color:var(--accent)}
+  .facts small{color:var(--accent)}
+  .tl .org,.edu .inst{color:var(--green)}
+  .tl .date{background:var(--soft);color:var(--accent)}
+  .timeline::before{background:var(--gold)}
+  .tl::before{border-color:var(--gold)}
+  .chip{background:var(--soft);color:var(--accent)}
+  .reg{background:linear-gradient(135deg,#1c4332,#173a2b)}
+  .reg h3{color:var(--gold)}
+  .contact{background:linear-gradient(135deg,#1c4332,#173a2b)}
+  .contact h2{color:#fff}
+  .contact p{color:#d6e5dc}
+  .contact .btn{background:var(--gold);border-color:var(--gold);color:#1b2b24}
+  .contact .btn:hover{background:#e0b25f}
+  .print-fab{background:var(--gold);color:#1b2b24}
+
+  .links a.dl{background:var(--gold);color:#1b2b24;margin-left:6px}
+  .links a.dl:hover{background:#e0b25f;color:#1b2b24}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    .hero .wrap,.about{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr 1fr}
+    .hero{padding-top:36px}
+    .hero-media{order:-1;padding:0}
+    .float{display:none}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    #about{padding-top:120px}
+  }
+  @media (max-width:620px){
+    body{font-size:15px}
+    section{padding:40px 0}
+    .grid3,.grid2{grid-template-columns:1fr}
+    .brand{font-size:1rem}
+    .float{font-size:.72rem;padding:7px 10px;max-width:150px}
+    .f2{right:-4px}
+    .card{padding:18px}
+    .timeline{padding-left:24px}
+    .contact{padding:34px 18px}
+    .btn{width:100%;justify-content:center}
+    .btns{width:100%}
+    .print-fab{padding:9px 14px;font-size:.8rem;right:10px;bottom:10px}
+    .photo{width:190px}
+    .stats{gap:10px;margin-bottom:-70px}
+    .stat{padding:14px 10px}
+    .stat b{font-size:.95rem}
+    #about{padding-top:130px}
+  }
+
+  /* ---------- PRINT: A4, exactly 2 pages ---------- */
+  @page{size:A4;margin:11mm 12mm}
+  @media print{
+    html{font-size:10pt}
+    body{background:#fff;font-size:10.8pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .nav,.print-fab,.float,.badge,.btns,footer,.contact,.no-print{display:none !important}
+    .print-only{display:block}
+    .wrap{width:100%}
+    .hero{background:none;padding:0 0 14px;border-bottom:3px solid var(--accent);margin-bottom:10px}
+    .hero .wrap{grid-template-columns:1fr 30mm;gap:16px}
+    .hero-media{order:2;padding:0}
+    .photo{width:30mm;border-radius:6px;box-shadow:none;font-size:1.6rem}
+    h1{font-size:28pt;margin:0 0 4px}
+    .role{font-size:13pt;margin:0 0 8px}
+    .lead{font-size:10.4pt;margin:0}
+    section{padding:12px 0 0}
+    .head{margin-bottom:10px}
+    .head h2{font-size:14pt;margin:0}
+    .head h2::after{height:2px;width:40px;margin-top:2px}
+    .head p{display:none}
+    .card{box-shadow:none;border-radius:6px;padding:12px 14px;break-inside:avoid;page-break-inside:avoid}
+    .about{grid-template-columns:1.35fr 1fr;gap:10px}
+    .about p{margin:0 0 7px}
+    .facts{gap:6px}.facts li{padding-bottom:6px;flex-direction:row;gap:8px}
+    .facts small{min-width:78px;font-size:.66rem}
+    .facts span{font-size:10pt}
+    .grid2{grid-template-columns:1fr 1fr;gap:12px}
+    .grid3{grid-template-columns:1fr 1fr 1fr;gap:12px}
+    .card h3{font-size:11.5pt;margin-bottom:6px}
+    .edu h3{font-size:11.5pt}
+    .edu .inst{margin-bottom:3px}
+    .meta{font-size:10pt;gap:4px 14px}
+    .chip{font-size:9.4pt;padding:3px 10px}
+    .timeline{gap:14px;padding-left:18px}
+    .timeline::before{left:4px;width:2px}
+    .tl::before{left:-16px;top:12px;width:9px;height:9px;border-width:3px}
+    .tl h3{font-size:12pt}
+    .tl .date{font-size:8.5pt;padding:2px 10px;margin-bottom:6px}
+    .tl li{margin-bottom:3px}
+    .lang div{padding-bottom:3px}
+    .decl{display:block;text-align:left;margin-top:8px}
+    .sign{display:block;text-align:right;margin-top:40px;font-weight:600}
+    .sign span{display:inline-block;border-top:1px solid #000;padding-top:3px;min-width:52mm;text-align:center}
+    .pagebreak{break-before:page;page-break-before:always}
+    a{color:inherit}
+    .stats{display:none !important}
+    #about{padding-top:12px}
+    .hero{color:var(--ink)}
+    h1{color:var(--ink)}
+    .role{color:var(--accent)}
+    .lead{color:var(--muted)}
+    .photo{border:2px solid var(--accent);box-shadow:none;border-radius:6px}
+    .reg h3{color:var(--gold)}
+  }
+</style>
+</head>
+<body id="top">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Habiba Akter <span>Lata</span></a>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a class="dl" href="cv.html">⬇ Download CV</a>
+    </nav>
+  </div>
+</header>
+
+<button class="print-fab" onclick="window.print()" aria-label="Print or save as PDF">🖨 Print / Save PDF</button>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge"><i></i> Open to new opportunities</span>
+      <h1>Habiba Akter Lata</h1>
+      <p class="role">Registered Nurse &amp; Midwife</p>
+      <p class="lead">A dedicated and compassionate nursing professional with strong clinical knowledge and hands-on experience in ward, emergency, ICU, NICU and OT settings. I provide safe, high-quality, patient-centered care while working closely with doctors and medical teams.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="#experience">View experience</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <!-- ছবি দিতে: photo.jpg নামে ছবিটি এই HTML ফাইলের পাশে রাখুন -->
+      <div class="photo">HL<img src="photo.jpg" alt="Habiba Akter Lata" onerror="this.remove()"></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>BNMC Reg. 108244</b><span>Valid until Nov 2031</span></div>
+    <div class="stat"><b>6 Months Internship</b><span>Jashore 250-Bed General Hospital</span></div>
+    <div class="stat"><b>Diploma in Nursing</b><span>Science &amp; Midwifery (3 Years)</span></div>
+    <div class="stat"><b>Labour Ward &middot; NICU &middot; ICU</b><span>Clinical training &amp; placements</span></div>
+  </div>
+</div>
+
+<main>
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="head"><h2>About me</h2><p>A quick professional overview</p></div>
+    <div class="about">
+      <div class="card">
+        <p>I am a BNMC-registered <b>Nurse &amp; Midwife</b> with a Diploma in Nursing Science &amp; Midwifery from Shirin Rahman Nursing Institute, Jashore, and a 6-month internship at Jashore 250-Bed General Hospital.</p>
+        <p>My clinical training covers <b>antenatal and postnatal care, gynae OT, labour ward, eclampsia, emergency, NICU, ICU and family planning</b>. I am skilled in patient assessment, medication administration, wound care and strict infection control.</p>
+        <p>I am hard working, sincere and eager to learn, and I take responsibility seriously. My goal is to build a career showing superior performance in patient care.</p>
+        <p class="print-only" style="margin:0"><b>Present Address:</b> Rupdia, Zirat, Jashore Sadar, Jashore.</p>
+      </div>
+      <div class="card">
+        <ul class="facts">
+          <li><small>Date of Birth</small><span>15 February 2002</span></li>
+          <li><small>Father</small><span>Md. Badsha Sheikh</span></li>
+          <li><small>Mother</small><span>Nergis Begum</span></li>
+          <li><small>Marital Status</small><span>Married</span></li>
+          <li><small>Religion</small><span>Islam &middot; Bangladeshi (By Birth)</span></li>
+          <li><small>Present</small><span>Rupdia, Zirat, Jashore Sadar, Jashore</span></li>
+          <li><small>Permanent</small><span>Raghunathpur, Nazirpur, Pirojpur</span></li>
+          <li><small>Mobile</small><span>01306-667968</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION (page 1 in print) ================= -->
+<section id="education">
+  <div class="wrap">
+    <div class="head"><h2>Education &amp; registration</h2><p>Academic background and professional licence</p></div>
+    <div class="grid2">
+      <div class="card reg">
+        <h3>BNMC Registration</h3>
+        <div class="meta">
+          <span><b>Reg. No:</b> 108244</span>
+          <span><b>Status:</b> Renewed</span>
+          <span><b>Exam passed:</b> 25 Sep 2026</span>
+          <span><b>Registered:</b> 18 Nov 2026</span>
+          <span><b>Valid upto:</b> 17 Nov 2031</span>
+        </div>
+      </div>
+      <div class="card edu">
+        <h3>Diploma in Nursing Science &amp; Midwifery</h3>
+        <div class="inst">Shirin Rahman Nursing Institute, Jashore</div>
+        <div class="meta"><span><b>Duration:</b> 3 Years</span><span><b>Council:</b> BNMC</span><span><b>Status:</b> Completed</span></div>
+      </div>
+      <div class="card edu">
+        <h3>Higher Secondary Certificate (H.S.C)</h3>
+        <div class="inst">Rupdia Shaheed Smrity College</div>
+        <div class="meta"><span><b>Group:</b> Humanities</span><span><b>Board:</b> Jashore</span><span><b>Year:</b> 2021</span><span><b>GPA:</b> 5.00</span></div>
+      </div>
+      <div class="card edu">
+        <h3>Secondary School Certificate (S.S.C)</h3>
+        <div class="inst">Rupdia Shaheed Smriti Secondary Girls School</div>
+        <div class="meta"><span><b>Group:</b> Humanities</span><span><b>Board:</b> Jashore</span><span><b>Year:</b> 2018</span><span><b>GPA:</b> 4.86</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE (page 2 in print) ================= -->
+<section id="experience" class="pagebreak">
+  <div class="wrap">
+    <div class="head"><h2>Internship &amp; clinical experience</h2><p>Hands-on hospital training across specialised units</p></div>
+    <div class="timeline">
+      <div class="tl card">
+        <h3>Intern Nurse</h3>
+        <div class="org">Jashore 250-Bed General Hospital, Jashore</div>
+        <span class="date">6 Months Internship</span>
+        <ul>
+          <li>Provided direct patient care under supervision of senior nurses and physicians.</li>
+          <li>Assisted in medication administration, wound care, vital-sign monitoring and patient assessment.</li>
+          <li>Followed strict infection control and patient safety protocols.</li>
+        </ul>
+      </div>
+      <div class="tl card">
+        <h3>Clinical Placement</h3>
+        <div class="org">Jashore 250-Bed General Hospital, Jashore</div>
+        <span class="date">During Diploma Course</span>
+        <ul>
+          <li>Antenatal &amp; Postnatal Ward, Gynae OT and Labour Ward</li>
+          <li>Eclampsia Unit and Emergency Unit</li>
+          <li>NICU, ICU and Family Planning Unit</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="wrap">
+    <div class="head"><h2>Skills &amp; expertise</h2><p>What I do in daily clinical practice</p></div>
+    <div class="grid3">
+      <div class="card"><h3>Clinical Care</h3><div class="chips">
+        <span class="chip">Patient Assessment</span><span class="chip">Vital Signs</span><span class="chip">Medication Administration</span><span class="chip">Wound Care</span><span class="chip">Infection Control</span></div></div>
+      <div class="card"><h3>Midwifery &amp; Specialty</h3><div class="chips">
+        <span class="chip">Antenatal Care</span><span class="chip">Labour Ward</span><span class="chip">Postnatal Care</span><span class="chip">Newborn Care (NICU)</span><span class="chip">Family Planning</span></div></div>
+      <div class="card"><h3>Professional</h3><div class="chips">
+        <span class="chip">Emergency / ICU / OT Support</span><span class="chip">Teamwork</span><span class="chip">Responsibility</span><span class="chip">Honesty</span><span class="chip">Eager to Learn</span></div></div>
+    </div>
+    <div class="grid2" style="margin-top:20px">
+      <div class="card"><h3>Languages</h3>
+        <div class="lang"><div><b>English</b><span>Excellent (speaking, reading, writing)</span></div><div><b>Bengali</b><span>Fluent (speaking, reading, writing)</span></div></div></div>
+      <div class="card"><h3>Declaration</h3>
+        <p style="margin:0;color:var(--muted);font-size:.92rem">I declare that all the information included here is true to the best of my knowledge. If required, this document can be supported by authentic certificates / papers.</p>
+        <div class="sign print-only"><span>Habiba Akter Lata</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Let's work together</h2>
+      <p>Open to nursing and midwifery opportunities in hospitals and clinics.</p>
+      <div class="btns" style="justify-content:center">
+        <a class="btn" href="tel:+8801306667968">📞 Call 01306-667968</a>
+        <a class="btn" href="https://wa.me/8801306667968" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn" href="cv.html">⬇ Download CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>&copy; Habiba Akter Lata &middot; Jashore, Bangladesh</footer>
+
+</body>
+</html>

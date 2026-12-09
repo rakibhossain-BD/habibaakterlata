@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume - Habiba Akter Lata</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --accent:#0f5c4d; --ink:#1f2933; --muted:#52606d; --line:#d5dde3; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; }
+  body { font-family: "Segoe UI", Arial, Helvetica, sans-serif; color:var(--ink); font-size:10.5pt; line-height:1.5; background:#e9edf0; }
+
+  .page { width:210mm; height:297mm; padding:13mm 16mm; margin:10px auto; background:#fff; position:relative; overflow:hidden; box-shadow:0 2px 10px rgba(0,0,0,.15); }
+
+  .header { display:flex; align-items:center; gap:18px; padding-bottom:10px; border-bottom:3px solid var(--accent); margin-bottom:10px; }
+  .photo { width:30mm; height:45mm; border:1.5px solid var(--accent); display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:9pt; text-align:center; flex:none; overflow:hidden; }
+  .photo img { width:100%; height:100%; object-fit:cover; }
+  .header h1 { margin:0; font-size:25pt; letter-spacing:.5px; color:var(--accent); line-height:1.15; text-transform:uppercase; }
+  .header .title { font-size:11.5pt; color:var(--muted); margin:2px 0 8px; }
+  .contact div { font-size:10pt; }
+  .contact b { display:inline-block; width:78px; color:var(--accent); }
+
+  h2 { font-size:12pt; color:#fff; background:var(--accent); padding:3px 10px; margin:12px 0 6px; text-transform:uppercase; letter-spacing:1px; }
+  p { margin:0 0 6px; text-align:justify; }
+
+  table.info { width:100%; border-collapse:collapse; }
+  table.info td { padding:2px 6px; vertical-align:top; border-bottom:1px dotted var(--line); }
+  table.info td:first-child { width:38%; font-weight:600; color:var(--accent); }
+
+  table.info4 td:nth-child(odd) { width:21%; white-space:nowrap; font-weight:600; color:var(--accent); }
+  table.info4 td:nth-child(even) { width:29%; font-weight:400; color:var(--ink); }
+  table.info4 td[colspan] { width:79%; }
+  .edu .line { font-size:10pt; margin-top:3px; }
+  .edu .line span { margin-right:16px; white-space:nowrap; }
+  .edu .line b { color:var(--muted); font-weight:400; }
+  .edu { border-left:3px solid var(--accent); padding:1px 0 1px 12px; margin-bottom:7px; }
+  .edu h3 { margin:0; font-size:11.5pt; }
+  .edu .sub { color:var(--muted); font-size:10pt; }
+  .edu table { border-collapse:collapse; margin-top:4px; }
+  .edu td { padding:0 14px 0 0; font-size:10pt; vertical-align:top; }
+  .edu td:first-child { color:var(--muted); width:150px; }
+
+  .exp { margin-bottom:12px; }
+  .exp h3 { margin:0; font-size:11.5pt; display:flex; justify-content:space-between; gap:10px; }
+  .exp h3 span { font-weight:400; color:var(--muted); font-size:10pt; white-space:nowrap; }
+  .exp .org { color:var(--accent); font-weight:600; font-size:10pt; margin-bottom:3px; }
+  ul { margin:3px 0 0; padding-left:18px; }
+  li { margin-bottom:3px; }
+
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:6px 24px; }
+  .sign { margin-top:110px; text-align:right; }
+  .sign .line { display:inline-block; border-top:1px solid var(--ink); padding-top:4px; min-width:55mm; text-align:center; font-weight:600; }
+  .pageno { position:absolute; bottom:8mm; left:0; right:0; text-align:center; font-size:8.5pt; color:var(--muted); }
+
+  /* Print / Save-as-PDF button (screen only) */
+  .print-btn { position:fixed; right:18px; bottom:18px; z-index:10; background:var(--accent); color:#fff; border:0; border-radius:999px; padding:11px 20px; font:600 10.5pt "Segoe UI", Arial, sans-serif; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.25); }
+  .print-btn:hover { filter:brightness(1.1); }
+
+  /* Tablet */
+  @media screen and (max-width:900px) {
+    .page { width:calc(100% - 20px); height:auto; min-height:0; padding:12mm 10mm; }
+    .pageno { position:static; margin-top:18px; }
+  }
+
+  /* Mobile */
+  @media screen and (max-width:640px) {
+    body { font-size:10pt; background:#fff; }
+    .page { width:100%; margin:0; padding:18px 16px 14px; box-shadow:none; border-bottom:8px solid #e9edf0; }
+    .header { flex-direction:column; text-align:center; gap:12px; }
+    .header h1 { font-size:20pt; }
+    .contact div { text-align:left; display:flex; gap:6px; }
+    .contact b { width:78px; flex:none; }
+    .photo { width:30mm; height:36mm; }
+    h2 { font-size:11pt; margin:16px 0 8px; }
+    p { text-align:left; }
+    table.info td { display:block; width:100% !important; border-bottom:0; padding:1px 0; }
+    .edu .line span { display:block; margin:0; }
+    table.info td:nth-child(odd) { white-space:normal; padding-top:7px; font-size:9pt; text-transform:uppercase; letter-spacing:.4px; }
+    table.info tr { display:block; border-bottom:1px dotted var(--line); padding-bottom:4px; }
+    .edu table, .edu tbody, .edu tr, .edu td { display:block; width:100%; }
+    .edu td:first-child { width:auto; font-size:9pt; padding-top:3px; }
+    .exp h3 { flex-direction:column; gap:0; }
+    .two { grid-template-columns:1fr; gap:0; }
+    .sign { margin-top:24px; }
+    .print-btn { right:12px; bottom:12px; padding:10px 16px; }
+  }
+
+  /* Print: always exact A4, 2 pages (overrides all screen layouts) */
+  @media print {
+    body { background:#fff; font-size:10.5pt; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .print-btn { display:none !important; }
+    .page { width:210mm; height:297mm; padding:13mm 16mm; margin:0; box-shadow:none; border:0; overflow:hidden; page-break-after:always; break-after:page; }
+    .page:last-child { page-break-after:auto; break-after:auto; }
+  }
+</style>
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()" aria-label="Print or save as PDF">🖨 Print / Save PDF</button>
+
+<!-- ===================== PAGE 1 ===================== -->
+<section class="page">
+  <div class="header">
+    <!-- ছবি দিতে চাইলে নিচের লাইনটি এভাবে বদলান: <div class="photo"><img src="photo.jpg" alt="Photo"></div> -->
+    <div class="photo"><img src="photo.jpg" alt="Habiba Akter Lata"></div>
+    <div>
+      <h1>Habiba Akter Lata</h1>
+      <div class="title">Registered Nurse &amp; Midwife (Diploma in Nursing Science &amp; Midwifery)</div>
+      <div class="contact">
+        <div><b>Mobile</b> 01306-667968</div>
+        <div><b>Address</b> Rupdia, Zirat, Jashore Sadar, Jashore</div>
+        <div><b>BNMC Reg.</b> 108244</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Career Objective</h2>
+  <p>A dedicated and compassionate Nursing Professional with strong clinical knowledge and hands-on experience in hospital environments including ward, emergency, ICU, and OT settings. Skilled in patient assessment, medication administration, wound care, and maintaining strict infection control standards. Committed to delivering safe, high-quality, and patient-centered care while collaborating effectively with doctors and medical teams to support positive patient outcomes.</p>
+
+  <h2>Personal Information</h2>
+  <table class="info info4">
+    <tr><td>Full Name</td><td>Habiba Akter Lata</td><td>Date of Birth</td><td>15 February 2002</td></tr>
+    <tr><td>Father's Name</td><td>Md. Badsha Sheikh</td><td>Mother's Name</td><td>Nergis Begum</td></tr>
+    <tr><td>Gender</td><td>Female</td><td>Marital Status</td><td>Married</td></tr>
+    <tr><td>Religion</td><td>Islam</td><td>Nationality</td><td>Bangladeshi (By Birth)</td></tr>
+    <tr><td>Present Address</td><td colspan="3">Rupdia, Zirat, Jashore Sadar, Jashore</td></tr>
+    <tr><td>Permanent Address</td><td colspan="3">Village: Raghunathpur, Post: Raghunathpur, PS: Nazirpur, District: Pirojpur</td></tr>
+  </table>
+
+  <h2>Professional Registration</h2>
+  <table class="info">
+    <tr><td>Council</td><td>Bangladesh Nursing and Midwifery Council (BNMC)</td></tr>
+    <tr><td>Registration No.</td><td>108244</td></tr>
+    <tr><td>Licensing Exam Passing Date</td><td>25 September 2026</td></tr>
+    <tr><td>Date of Registration</td><td>18 November 2026</td></tr>
+    <tr><td>Valid Upto</td><td>17 November 2031 (Status: Renewed)</td></tr>
+  </table>
+
+  <h2>Educational Qualification</h2>
+  <div class="edu">
+    <h3>Diploma in Nursing Science &amp; Midwifery (3 Years)</h3>
+    <div class="sub">Shirin Rahman Nursing Institute, Jashore</div>
+    <table>
+      <tr><td>Board / Council</td><td>Bangladesh Nursing and Midwifery Council</td></tr>
+      <tr><td>Status</td><td>Completed (including 6 months internship)</td></tr>
+    </table>
+  </div>
+  <div class="edu">
+    <h3>Higher Secondary Certificate (H.S.C)</h3>
+    <div class="sub">Rupdia Shaheed Smrity College</div>
+    <div class="line"><span><b>Group:</b> Humanities</span><span><b>Board:</b> Jashore</span><span><b>Passing Year:</b> 2021</span><span><b>Result:</b> GPA 5.00</span></div>
+  </div>
+  <div class="edu">
+    <h3>Secondary School Certificate (S.S.C)</h3>
+    <div class="sub">Rupdia Shaheed Smriti Secondary Girls School</div>
+    <div class="line"><span><b>Group:</b> Humanities</span><span><b>Board:</b> Jashore</span><span><b>Passing Year:</b> 2018</span><span><b>Result:</b> GPA 4.86</span></div>
+  </div>
+</section>
+
+<!-- ===================== PAGE 2 ===================== -->
+<section class="page">
+  <h2 style="margin-top:0">Internship &amp; Clinical Experience</h2>
+
+  <div class="exp">
+    <h3>Intern Nurse <span>6 Months</span></h3>
+    <div class="org">Jashore 250-Bed General Hospital, Jashore</div>
+    <ul>
+      <li>Completed a 6-month internship under supervision of senior nurses and physicians.</li>
+      <li>Provided direct patient care across ward and specialised units.</li>
+      <li>Assisted in medication administration, wound care, vital-sign monitoring and patient assessment.</li>
+      <li>Followed strict infection control and patient safety protocols.</li>
+    </ul>
+  </div>
+
+  <div class="exp">
+    <h3>Clinical Placement <span>During Diploma Course</span></h3>
+    <div class="org">Jashore 250-Bed General Hospital, Jashore</div>
+    <ul>
+      <li>Antenatal and Postnatal Ward</li>
+      <li>Gynae Operation Theatre (OT) and Labour Ward</li>
+      <li>Eclampsia Unit and Emergency Unit</li>
+      <li>NICU and ICU</li>
+      <li>Family Planning Unit</li>
+    </ul>
+  </div>
+
+  <h2>Core Skills</h2>
+  <div class="two">
+    <ul>
+      <li>Patient assessment &amp; vital-sign monitoring</li>
+      <li>Medication administration</li>
+      <li>Wound care &amp; dressing</li>
+      <li>Infection control practices</li>
+    </ul>
+    <ul>
+      <li>Antenatal, intranatal &amp; postnatal care</li>
+      <li>Emergency, ICU &amp; OT support</li>
+      <li>Newborn care (NICU)</li>
+      <li>Teamwork with doctors &amp; medical staff</li>
+    </ul>
+  </div>
+
+  <h2>Key Qualities</h2>
+  <ul>
+    <li>Aspiration to build a career showing superior performance.</li>
+    <li>Hard working, sincere and eager to learn.</li>
+    <li>Ability to take responsibility; honest and compassionate.</li>
+  </ul>
+
+  <h2>Language Proficiency</h2>
+  <table class="info">
+    <tr><td>English</td><td>Excellent in speaking, reading and writing</td></tr>
+    <tr><td>Bengali</td><td>Fluent in speaking, reading and writing</td></tr>
+  </table>
+
+  <h2>Declaration</h2>
+  <p>I declare that all the information included here is true to the best of my knowledge. If required, this document can be supported by authentic certificates / papers.</p>
+
+  <div class="sign">
+    <div class="line">Habiba Akter Lata</div><br>
+    <span style="font-size:10pt;color:var(--muted)">Date: ____ / ____ / ________</span>
+  </div>
+</section>
+
+</body>
+</html>
